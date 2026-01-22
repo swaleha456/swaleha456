@@ -1,16 +1,13 @@
-## Hi there 👋
+<h2 align="left">Hi 👋 I'm Swaleha</h2>
+<p align="left">
+  Full-Stack Developer (Frontend-Focused)
+</p>
 
-<!--
-**swaleha456/swaleha456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://komarev.com/ghpvc/?username=swaleha456&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,html,css,postgres,mongodb" />
+</p>
